@@ -48,7 +48,9 @@ Render:
 This is a text. It also features a very thought-provoking question, doesn’t it? Finally, the last sentence omits the full-stop, knowing that Pipp is smart enough to include it on its own.
 ```
 
-The great thing is that the input automatically adjusts every single sentence to your style guide. Imagine if there was a (rather odd) custom style guide, demanding a new line and hyphen after each sentence, instead of a space. The same input would render the following result:
+The great thing is that the input automatically adjusts every single sentence to your style guide. 
+
+Imagine if there was a (rather odd) custom style guide, demanding a new line and hyphen after each sentence, instead of a space. The same input would render the following result:
 
 ```
 document.pipp:
