@@ -10,6 +10,8 @@ Render:
 Pipp is awesome!
 ```
 
+# Multiline Texts
+
 Texts can span multiple lines. 
 
 > Note that new line characters are not rendered. If you want to start your text in a new line, you have to use a paragraph. The following example shows a text spanning over multiple lines:
@@ -25,6 +27,8 @@ Render:
 
 This text covers multiple lines!
 ```
+
+# Whitespace & Punctuation
 
 Pipp also removes all other white space in texts according to the used style guide. If you do not end your text with either a full-stop `.`, exclamation mark `!` or question mark `?`, Pipp will automatically insert a full-stop:
 
@@ -64,6 +68,8 @@ This is a text.
 
 This shows the main focus of Pipp quite well: you focus on the content, whereas Pipp and your style guide focus on the formal aspects.
 
+# Escaping Characters
+
 One question you might have asked yourself is how you can display quotation marks in texts if they are required characters. The good news is that you will need them quite seldom, as Pipp renders citations using the `citation` instruction. But if you ever need to display it, for example in a text block describing your favourite punctuation characters, you can escape the quotation mark, and all other punctuation characters, by adding a backslash `\` before it.
 Thus, `\.` describes a full-stop, `\!` describes a exclamation mark, `\?` describes a question mark, and `\”` describes a quotation mark, without instructing Pipp to interpret the input as the end of a sentence or the end of the entire text block.
 
@@ -76,6 +82,8 @@ My favourite characters are probably the quotation mark " and the full-stop . Aw
 ```
 
 > Note how using the strange style guide from before does not indicate the end of a sentence here
+
+# Markdown
 
 Texts support \_italic_ and \**strong** markdown.
 The underscore and asterisk can be escaped as well in case you want to render `_italic_` not as _italic_, but actually as `_italic_`, for example.
