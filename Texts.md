@@ -1,4 +1,4 @@
-Texts are the fundamental building blocks of your Pipp documents. Texts are enclosed by double quotation marks (“) and represent textual content rendered in your PDF. The following example renders: 
+Texts are the fundamental building blocks of your Pipp documents. Texts are enclosed by double quotation marks (“) and represent textual content rendered in your PDF. The following example renders a text: 
 
 ```
 document.pipp:
