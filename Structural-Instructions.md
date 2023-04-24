@@ -11,7 +11,7 @@ The instruction accepts no arguments
 
 # Title Page
 
-A title page is usually the first page introducing the reader to the topic, author, and can include other valuable facts.
+A title page is usually the first page introducing the reader to the topic, author, and other valuable facts.
 
 > The `titlepage` instruction makes use of the project's configurations, so make sure the `config` instruction is set up properly.
 
