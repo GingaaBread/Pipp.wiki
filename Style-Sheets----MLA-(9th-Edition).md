@@ -2,7 +2,7 @@ Pipp supports MLA in its 9th Edition.
 
 # General Layout
 
-Pipp pages use white, standardised American Post (8.5 x 11-inch) size pages with 1inch margin all around.
+Pipp pages use white, standardised American Post (8.5 x 11-inch) size pages with a 1 inch margin all around.
 
 Pipp paragraphs are double-spaced and the 12 pt. _Times New Roman_ font is used.
 
