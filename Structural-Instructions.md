@@ -1,4 +1,4 @@
-Structural instructions are instructions that add a certain structure to your document.
+Structural instructions are instructions that add a certain elemental structure to your document.
 
 # Table of Contents
 
@@ -7,7 +7,7 @@ Adds a "Table of Contents" section to the current position. A "Table of Contents
 Instruction Definition:
 `tableofcontents`
 
-The instruction takes accepts no arguments
+The instruction accepts no arguments
 
 # Title Page
 
@@ -18,7 +18,7 @@ A title page is usually the first page introducing the reader to the topic, auth
 Instruction Definition:
 `titlepage`
 
-The instruction takes accepts no arguments
+The instruction takes no arguments
 
 # Appendix
 
@@ -27,7 +27,7 @@ An appendix lists further material you want to include in your paper. It automat
 Instruction Definition:
 `appendix`
 
-The instruction takes accepts no arguments
+The instruction accepts no arguments
 
 # Blank Page
 
@@ -36,4 +36,4 @@ A blank page adds no content to the current position of the current page, adds a
 Instruction Definition:
 `blank`
 
-The instruction takes accepts no arguments
+The instruction accepts no arguments
