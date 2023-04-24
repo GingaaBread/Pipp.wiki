@@ -2,7 +2,7 @@ Pipp supports MLA in its 9th Edition.
 
 # Title Pages
 
-In MLA, a title page is replaced by a simple header, except if there are multiple authors working on a document.
+In MLA, a title page is replaced by a simple header, unless multiple authors work on a document.
 
 _Required Configurations_:
 An MLA header requires the first and last names of all authors, the first and last name of the assessor (for example, an instructor), the context (for example, a class seminar), and the date.
