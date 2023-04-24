@@ -1,11 +1,31 @@
 Pipp supports MLA in its 9th Edition.
 
+# General Layout
+
+Pipp pages use white, standardised American Post (8.5 x 11-inch) size pages with 1inch margin all around.
+
+Pipp paragraphs are double-spaced and the 12 pt. _Times New Roman_ font is used.
+
+The first sentences of paragraphs are indented 0.5 inches from the left margin (using tabulation).
+
+Exactly one space is inserted before a new in-line sentence.
+
+White space of more than one space is silently removed within texts.
+
+White space separating a character from an unescaped punctuation mark is silently removed.
+
+Pages are numbered in the top right corner next to your name 0.5 inches from the right. By default, the header counts as the first page, whereas an entire title page does not count as a page. Pages are numbered using Arabic numerals.
+
+Strong markdown is not allowed for emphasis, italic markdown only if absolutely necessary.
+
+An endnotes section is allowed, but must be placed before the works cited (bibliography) section.
+
 # Title Pages
 
 In MLA, a title page is replaced by a simple header, unless multiple authors work on a document.
 
 _Required Configurations_:
-An MLA header requires the first and last names of all authors, the first and last name of the assessor (for example, an instructor), the context (for example, a class seminar), and the date.
+An MLA header requires the first and last names of all authors, the first and last name of the assessor (for example, an instructor), the context (for example, a class seminar), and the date. After that, the title of the document is written. The title must not be placed in quotation marks or contain markdown. Otherwise Pipp will warn you about an undefined MLA extension.
 
 ## Authors
 
@@ -38,7 +58,7 @@ Information about assessors is given in the `assessor` configuration. It accepts
 
 ## Publication
 
-Contexts are defined in the `publication` configuration. It accepts the `title` argument describing the title of the context of the paper.
+Contexts and dates are defined in the `publication` configuration. It accepts the `title` argument describing the title of the context of the paper and `date` for the date of the paper. If the `date` argument is omitted, Pipp will use the date of document creation. To leave out the date supply the `date "None"` option. Note that Pipp warns you about a missing MLA requirement if left out.
 
 _Example:_
 ```
@@ -47,4 +67,30 @@ config
    assessor "Marie Merryweather"
    publication
       title "English Writing Class"
+      date "10.06.1999"
 ```
+
+### Titles
+
+Titles are specified in the `title` configuration, only accepting the title without enclosed quotation marks or markdown. Pipp will automatically apply the correct MLA case for the title.
+
+_Example_:
+```
+config
+   title "why b-major is a boring chord"
+```
+
+The `title` argument also accepts a mix of texts and `citation` instructions, used for referencing other works already in the title. The `citation` instruction is explained in detail below.
+
+_Example_:
+```
+config
+   title 
+      "why 
+      citation "TheWitcher3"
+      "is amazing"
+```
+
+# Chapters
+
+MLA does not define formal aspects of chapters. Pipp will use Pipp's default chapter style.
