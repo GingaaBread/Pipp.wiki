@@ -70,7 +70,7 @@ config
       date "10.06.1999"
 ```
 
-### Titles
+## Titles
 
 Titles are specified in the `title` configuration, only accepting the title without enclosed quotation marks or markdown. Pipp will automatically apply the correct MLA case for the title.
 
