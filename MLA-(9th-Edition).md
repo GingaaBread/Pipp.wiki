@@ -1,4 +1,9 @@
-Pipp supports MLA in its 9th Edition.
+Pipp supports MLA in its 9th Edition. To apply this style sheet, use the `style "MLA9"` configuration like so:
+
+```
+config
+   style "MLA9"
+```
 
 # General Layout
 
