@@ -102,7 +102,7 @@ MLA does not define formal aspects of chapters. Pipp will use Pipp's default cha
 
 # Citations
 
-Citations refer to works located in the default `bibliography.pipp` file. Note that MLA9 refers to the bibliography as works cited, instead.
+Citations refer to works located in the default `bibliography.pipp` file. Note that MLA9 refers to the bibliography as works-cited, instead.
 To cite a work, use the `citation` instruction, followed by the ID of the work and the citated text.
 
 Example:
@@ -113,4 +113,4 @@ citation "Pipp", "Citations refer to works located in the default `bibliography.
 
 # Works Cited
 
-To display the works cited page, use `workscited`
+To display the works-cited page, use `bibliography`
