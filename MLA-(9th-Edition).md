@@ -11,7 +11,7 @@ Pipp pages use white, standardised American Post (8.5 x 11-inch) size pages with
 
 Pipp paragraphs are double-spaced and the 12 pt. _Times New Roman_ font is used.
 
-The first sentences of paragraphs are indented 0.5 inches from the left margin (using tabulation).
+The first sentences of paragraphs are indented 0.5 inches from the left margin.
 
 Exactly one space is inserted before a new in-line sentence.
 
