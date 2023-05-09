@@ -5,6 +5,8 @@ config
    style "MLA9"
 ```
 
+If MLA is used, Pipp will infer the `type "Paper"` configuration.
+
 # General Layout
 
 Pipp pages use white, standardised American Post (8.5 x 11-inch) size pages with a 1 inch margin all around.
