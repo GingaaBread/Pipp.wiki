@@ -46,8 +46,6 @@ config
                 whitespace "Escaped"
                 bold "No"
                 italic "If Necessary"
-                endnotes
-                    before "Bibliography"
         font
             name "Times New Roman"
             size "11"
@@ -56,6 +54,9 @@ config
             display "Top Right"
             margin "0.5"
             skip "0"
+            allow
+                endnotes
+                    before "Bibliography"
 ```
 
 # Title Pages
