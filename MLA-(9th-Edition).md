@@ -27,6 +27,37 @@ Strong markdown is not allowed for emphasis, italic markdown only if absolutely 
 
 An endnotes section is allowed, but must be placed before the works cited (bibliography) section.
 
+Internally, Pipp applies the following configurations for the general layout:
+```
+config
+    # General Layout
+    style "MLA9"
+    type "Paper"
+    paper
+        length "8.5"
+        width "11"
+        margin "1"
+        spacing "Double"
+        paragraph
+            indentation "0.5"
+        sentence
+            before "Space"
+            allow
+                whitespace "Escaped"
+                bold "No"
+                italic "If Necessary"
+                endnotes
+                    before "Bibliography"
+        font
+            name "Times New Roman"
+            size "11"
+        page
+            in "Arabic"
+            display "Top Right"
+            margin "0.5"
+            skip "0"
+```
+
 # Title Pages
 
 In MLA, a title page is replaced by a simple header, unless multiple authors work on a document.
