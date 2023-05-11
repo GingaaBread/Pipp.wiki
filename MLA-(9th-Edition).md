@@ -142,7 +142,10 @@ To cite a work, use the `citation` instruction, followed by the ID of the work a
 Example:
 ```
 "The official Pipp wiki states that"
-citation "Pipp", "Citations refer to works located in the default `bibliography.pipp` file"
+citation
+   of "Citations refer to works located in the default `bibliography.pipp` file"
+   in "Pipp"
+   page "25"
 ```
 
 # Works Cited
