@@ -31,9 +31,9 @@ Internally, Pipp applies the following configurations for the general layout:
 ```
 config
     # General Layout
-    style "MLA9"
     type "Paper"
-    paper
+    style
+        of "MLA9"
         length "8.5"
         width "11"
         margin "1"
@@ -41,9 +41,9 @@ config
         paragraph
             indentation "0.5"
         sentence
-            before "Space"
+            before " "
             allow
-                whitespace "Escaped"
+                whitespace "Escape"
                 bold "No"
                 italic "If Necessary"
         font
@@ -125,7 +125,7 @@ _Example_:
 ```
 config
    title 
-      "why 
+      "why"
       citation "TheWitcher3"
       "is amazing"
 ```
