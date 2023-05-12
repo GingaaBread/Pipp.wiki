@@ -35,7 +35,7 @@ config
     style
         of "MLA9"
         layout
-            length "8.5"
+            height "8.5"
             width "11"
             margin "1"
             spacing "Double"
