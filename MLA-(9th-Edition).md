@@ -34,10 +34,11 @@ config
     type "Paper"
     style
         of "MLA9"
-        length "8.5"
-        width "11"
-        margin "1"
-        spacing "Double"
+        layout
+            length "8.5"
+            width "11"
+            margin "1"
+            spacing "Double"
         paragraph
             indentation "0.5"
         sentence
