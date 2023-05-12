@@ -55,9 +55,10 @@ config
             display "Top Right"
             margin "0.5"
             skip "0"
-            allow
-                endnotes
-                    before "Bibliography"
+        structure        
+            endnotes
+                 allow
+                      before "Bibliography"
 ```
 
 # Title Pages
