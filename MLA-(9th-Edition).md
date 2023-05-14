@@ -39,14 +39,6 @@ config
             width "11"
             margin "1"
             spacing "Double"
-        paragraph
-            indentation "0.5"
-        sentence
-            before " "
-            allow
-                whitespace "Escape"
-                bold "No"
-                italic "If Necessary"
         font
             name "Times New Roman"
             size "11"
@@ -55,7 +47,15 @@ config
             display "Top Right"
             margin "0.5"
             skip "0"
-        structure        
+        structure
+            paragraph
+                indentation "0.5"
+            sentence
+                before " "
+                allow
+                    whitespace "Escape"
+                    bold "No"
+                    italic "If Necessary"
             endnotes
                  allow
                       before "Bibliography"
