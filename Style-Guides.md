@@ -52,6 +52,7 @@ b) a span including the start and end in the skip "1-5", "5-19", "100-200"
 c) a list of the prior separated by exactly one comma and space "2, 4-5, 9, 14-19"
 
 _Example_:
+```
 config
    style
       of "MLA9"
@@ -60,6 +61,7 @@ config
          display: "Bottom"
          margin: "0.5"
          skip "2; 4-5"
+```
 
 ## Font
 
@@ -70,6 +72,7 @@ size: The size of the font in pt
 colour: The colour of the font as a six-figure hexadecimal colour
 
 _Example_:
+```
 config
    style
       of "MLA9"
@@ -77,6 +80,7 @@ config
          name "Arial"
          size "15"
          colour "#eeefff"
+```
 
 ## Structures
 
@@ -90,9 +94,11 @@ To change the paragraph configurations, override the `paragraph` configuration. 
 indentation: The indentation in inches of a new paragraph
 
 _Example_:
+```
 config
    style
       of "MLA9"
       structure
          paragraph
             indentation "0"
+```
