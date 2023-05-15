@@ -49,7 +49,7 @@ margin: the margin of the numeration to the respective document side in inches
 skip: a list of pages that should not be enumerated. If used, a page number must be supplied as either 
 a) a single number "1", "5" or "19"
 b) a span including the start and end in the skip "1-5", "5-19", "100-200"
-c) a list of the prior separated by exactly one comma and space "2, 4-5, 9, 14-19"
+c) a list of the prior separated by commas "2", "4-5", "9", "14-19"
 
 _Example_:
 ```
@@ -60,7 +60,7 @@ config
          in "Roman"
          display: "Bottom"
          margin: "0.5"
-         skip "2; 4-5"
+         skip "2", "4-5", "9"
 ```
 
 ## Font
