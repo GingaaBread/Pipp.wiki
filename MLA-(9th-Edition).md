@@ -99,7 +99,7 @@ Information about assessors is given in the `assessor` configuration. It accepts
 
 ## Publication
 
-Contexts and dates are defined in the `publication` configuration. It accepts the `title` argument describing the title of the context of the paper and `date` for the date of the paper. If the `date` argument is omitted, Pipp will use the date of document creation. To leave out the date supply the `date "None"` option. Note that Pipp warns you about a missing MLA requirement if left out.
+Contexts about the publication of the document are defined in the `publication` configuration. It accepts the `title` argument describing the title of the context of the paper and `date` for the date of the paper. If the `date` argument is omitted, Pipp will use the date of document creation. To leave out the date supply the `date "None"` option. Note that Pipp warns you about a missing MLA requirement if left out.
 
 _Example:_
 ```
