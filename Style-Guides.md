@@ -102,3 +102,35 @@ config
          paragraph
             indentation "0"
 ```
+
+### Sentences
+
+To change the sentence configurations, override the `sentence` configuration. It accepts the following configurations:
+- `before`: The string added before each sentence except the first sentence of a paragraph
+- `allow`: A list of configurations describing what the style guide allows within sentences. It accepts:
+1. `whitespace`: Should whitespace be removed, escaped or left in ("Remove", "Escape", "Yes")
+2. `bold`: Should bold text be allowed in sentences using the `bold` instruction ("Yes", "No", "If Necessary")
+3. `italic`: Should italic text be allowed in sentences using the `italic` instruction ("Yes", "No", "If Necessary")
+
+_Example_:
+```
+sentence
+   before " "
+   allow
+      whitespace "Escape"
+      bold "No"
+      italic "If Necessary"
+```
+
+### Endnotes
+
+To change the endnotes configurations, override the `endnotes` configuration. It accepts the following configurations:
+- `allow`: A list of configurations describing what the style guide allows in regard to endnotes. It accepts:
+1. `before`: Only allows the endnotes section to appear before a specified structural instruction (bibliography, appendix, etc.)
+
+_Example_:
+```
+endnotes
+   allow
+      before bibliography
+```
