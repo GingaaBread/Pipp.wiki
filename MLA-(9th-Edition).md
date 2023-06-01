@@ -42,7 +42,7 @@ config
         font
             name "Times New Roman"
             size "11"
-        page
+        numeration
             in "Arabic"
             display "Top Right"
             margin "0.5"
