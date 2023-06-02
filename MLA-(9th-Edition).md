@@ -58,7 +58,7 @@ config
                     italic "If Necessary"
             endnotes
                  allow
-                      before "Bibliography"
+                      before bibliography
 ```
 
 # Title Pages
