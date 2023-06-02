@@ -147,7 +147,7 @@ Example:
 citation
    of "Citations refer to works located in the default `bibliography.pipp` file"
    in "Pipp"
-   page "25"
+   numeration "25"
 ```
 
 # Works Cited
