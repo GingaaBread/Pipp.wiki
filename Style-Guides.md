@@ -22,10 +22,10 @@ To apply a custom style, the second approach must be used.
 
 To change the general layout, use the `layout` configuration. It accepts the following configurations:
 
-width: The width of the document in inches
-height: The height of the document in inches
-margin: The margin of components to the side of the document (by default to the left) in inches
-spacing: The spacing between lines within a paragraph. Allowed values: "1" or "Single" for single-spacing, "1.5" or "Increased" for increased-spacing, and "2" or "Double" for double-spacing
+- width: The width of the document in inches
+- height: The height of the document in inches
+- margin: The margin of components to the side of the document (by default to the left) in inches
+- spacing: The spacing between lines within a paragraph. Allowed values: "1" or "Single" for single-spacing, "1.5" or "Increased" for increased-spacing, and "2" or "Double" for double-spacing
 
 _Example_:
 ```
