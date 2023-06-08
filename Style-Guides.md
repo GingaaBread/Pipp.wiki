@@ -50,6 +50,10 @@ To change the display of page numeration, override the `numeration` configuratio
 	- a single number "1", "5" or "19"
 	- a span including the start and end in the skip "1-5", "5-19", "100-200"
 	- a list of the prior separated by commas "2", "4-5", "9", "14-19"
+- author: should the names of the authors be inserted before the page number? If used, expects a keyword, instead of a text.
+	- firstname: Displays only the first names of all authors
+	- lastname: Displays only the last names of all authors
+	- name: Displays the full names of all authors
 
 _Example_:
 ```
@@ -61,6 +65,7 @@ config
          display: "Bottom"
          margin: "0.5"
          skip "2", "4-5", "9"
+         author lastname
 ```
 
 ## Font
