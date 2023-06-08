@@ -47,9 +47,9 @@ To change the display of page numeration, override the `numeration` configuratio
 - display: the location of the numeration. Allowed types: "Top Right", "Top", "Top Left", "Bottom Right", "Bottom", "Bottom Left"
 - margin: the margin of the numeration to the respective document side in inches
 - skip: a list of pages that should not be enumerated. If used, a page number must be supplied as either 
-- a) a single number "1", "5" or "19"
-- b) a span including the start and end in the skip "1-5", "5-19", "100-200"
-- c) a list of the prior separated by commas "2", "4-5", "9", "14-19"
+	- a single number "1", "5" or "19"
+	- a span including the start and end in the skip "1-5", "5-19", "100-200"
+	- a list of the prior separated by commas "2", "4-5", "9", "14-19"
 
 _Example_:
 ```
