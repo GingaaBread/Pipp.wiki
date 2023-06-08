@@ -47,6 +47,7 @@ config
             display "Top Right"
             margin "0.5"
             skip "0"
+            author lastname
         structure
             paragraph
                 indentation "0.5"
