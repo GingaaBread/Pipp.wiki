@@ -88,6 +88,21 @@ config
 
 > You can also use the `name` attribute to define your first and last name. In that case, Pipp will interpret every letter until the first space as your first name and the rest as your last name. If there is no space, Pipp will halt with an error.
 
+_Example Configuration One Author Using "Name"_:
+```
+config
+   author
+      name "John Doe"
+```
+
+> Note that this can be shortened down even more if you are only using a `name` configuration:
+
+_Example Configuration One Author Using Textuals_:
+```
+config
+   author John Doe"
+```
+
 ## Assessors
 
 Information about assessors is given in the `assessor` configuration. It accepts all arguments that the `of` argument of the `author` configuration accepts. Additionally, the `of` argument of the `assessor` configuration accepts a `role` argument, describing the role of the assessor. This could, for example, be _instructor_, _teacher_, etc.
