@@ -133,16 +133,7 @@ config
    title "why b-major is a boring chord"
 ```
 
-The `title` argument also accepts a mix of texts and `citation` instructions, used for referencing other works already in the title. The `citation` instruction is explained in detail below.
-
-_Example_:
-```
-config
-   title 
-      "why"
-      citation "TheWitcher3"
-      "is amazing"
-```
+The `title` argument also accepts `citation` instructions, which is useful when the title of your document contains a work or quote that you need to cite. To learn more about citations, check out the respective wiki entry.
 
 # Chapters
 
