@@ -100,12 +100,14 @@ config
 _Example Configuration One Author Using Textuals_:
 ```
 config
-   author John Doe"
+   author "John Doe"
 ```
 
 ## Assessors
 
-Information about assessors is given in the `assessor` configuration. It accepts all arguments that the `of` argument of the `author` configuration accepts. Additionally, the `of` argument of the `assessor` configuration accepts a `role` argument, describing the role of the assessor. This could, for example, be _instructor_, _teacher_, etc.
+Information about assessors is given in the `assessor` configuration. It accepts all arguments that the `of` argument of the `author` configuration accepts, except the `id` configuration. Additionally, the `of` argument of the `assessor` configuration accepts a `role` argument, describing the role of the assessor. This could, for example, be _instructor_, _teacher_, etc.
+
+> For examples check out the `Authors` section
 
 ## Publication
 
