@@ -9,23 +9,15 @@ If MLA is used, Pipp will infer the `type "Paper"` configuration.
 
 # General Layout
 
-Pipp pages use white, standardised American Letter(8.5 x 11-inch) sized pages with a 1-inch margin all around.
-
-Pipp paragraphs are double-spaced, and the 12 pt. _Times New Roman_ font is used.
-
-The first sentences of paragraphs are indented 0.5 inches from the left margin.
-
-Exactly one space is inserted before a new in-line sentence.
-
-White space of more than one space is silently removed within texts.
-
-White space separating a character from an unescaped punctuation mark is silently removed.
-
-Pages are numbered in the top right corner next to your name 0.5 inches from the right. By default, the header counts as the first page, whereas an entire title page does not count as a page. Pages are numbered using Arabic numerals.
-
-Strong markdown is not allowed for emphasis, italic markdown only if absolutely necessary.
-
-An endnotes section is allowed, but must be placed before the works cited (bibliography) section.
+- Pipp pages use white, standardised American Letter(8.5 x 11-inch) sized pages with a 1-inch margin all around.
+- Pipp paragraphs are double-spaced, and the 12 pt. _Times New Roman_ font is used.
+- The first sentences of paragraphs are indented 0.5 inches from the left margin.
+- Exactly one space is inserted before a new in-line sentence.
+- White space of more than one space is silently removed within texts.
+- White space separating a character from an unescaped punctuation mark is silently removed.
+- Pages are numbered in the top right corner next to your name 0.5 inches from the right. By default, the header counts as the first page, whereas an entire title page does not count as a page. Pages are numbered using Arabic numerals.
+- Bold text is not allowed for emphasis, italic text only if absolutely necessary.
+- An endnotes section is allowed, but must be placed before the works cited (bibliography) section.
 
 Internally, Pipp applies the following configurations for the general layout:
 ```
