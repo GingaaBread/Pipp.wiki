@@ -54,7 +54,7 @@ config
                       before bibliography
 ```
 
-# Title Pages
+# Title Pages & Headers
 
 In MLA, a title page is replaced by a simple header, unless multiple authors work on a document.
 
@@ -103,11 +103,19 @@ config
    author "John Doe"
 ```
 
+If there is one author, the document receives a header. If there is more than one author, the document receives an entire title page.
+
+The full name of the author is the first part of the header, followed by double-spacing.
+
 ## Assessors
 
 Information about assessors is given in the `assessor` configuration. It accepts all arguments that the `of` argument of the `author` configuration accepts, except the `id` configuration. Additionally, the `of` argument of the `assessor` configuration accepts a `role` argument, describing the role of the assessor. This could, for example, be _instructor_, _teacher_, etc.
 
 > For examples check out the `Authors` section
+
+All assessors will be displayed in the header, separated by a comma. If there are multiple assessors, after the comma before the last assessor will be an `and`. Even if there is more than one assessor, as long as there is only one author, a header will be used, instead of an entire title page. 
+
+The full names of all assessors are the second part of the header. Note that MLA does not require the names to be sorted lexicographically, so Pipp will list them in the order they were specified in.
 
 ## Publication
 
