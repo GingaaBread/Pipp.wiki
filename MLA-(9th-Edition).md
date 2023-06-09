@@ -9,9 +9,9 @@ If MLA is used, Pipp will infer the `type "Paper"` configuration.
 
 # General Layout
 
-Pipp pages use white, standardised American Post (8.5 x 11-inch) size pages with a 1 inch margin all around.
+Pipp pages use white, standardised American Letter(8.5 x 11-inch) sized pages with a 1-inch margin all around.
 
-Pipp paragraphs are double-spaced and the 12 pt. _Times New Roman_ font is used.
+Pipp paragraphs are double-spaced, and the 12 pt. _Times New Roman_ font is used.
 
 The first sentences of paragraphs are indented 0.5 inches from the left margin.
 
