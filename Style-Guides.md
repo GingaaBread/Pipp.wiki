@@ -91,7 +91,27 @@ config
 
 To change how certain structural elements are displayed, override the `structure` configuration
 
-It accepts the following structures: Texts, Paragraphs, Endnotes
+It accepts the following structures: Headers, Texts, Paragraphs, Endnotes
+
+### Headers
+
+To change the header configurations, override the `header` configuration. It accepts the following configurations:
+- `font`: The font configurations used for the header texts
+- `spacing`: The spacing between each header texts (1, 1.5 or 2)
+
+_Example_:
+```
+config
+   style
+      of "MLA9"
+      structure
+         header
+            font
+               name "Times Roman"
+               size "14"
+               color "#000000"
+            spacing "2"
+```
 
 ### Paragraphs
 
