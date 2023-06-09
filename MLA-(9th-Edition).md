@@ -63,8 +63,10 @@ An MLA header requires the first and last names of all authors, the first and la
 
 ## Authors
 
-Information about the authors is specified in the `author` configuration. It accepts one or more `of` arguments, specifying details about the author. If only one `of` argument is given, it can be left out as well. The `of` argument requires both a `firstname` and `lastname` argument, determining the first and last name of the current author. In case your assessor requires you to specify some form of identification (for example, a matriculation number), the `id` argument can be used. Note that if used Pipp warns you about the use of an undefined MLA extension.
+Information about the authors is specified in the `author` configuration. It accepts one or more `of` arguments, specifying details about the author. If only one `of` argument is given, it can be left out as well. The `of` argument requires both a `firstname` and `lastname` argument, determining the first and last name of the current author. In case your assessor requires you to specify some form of identification (for example, a matriculation number), the `id` argument can be used. Note that if used, Pipp warns you about the use of an undefined MLA extension.
+
 _Example Configuration_:
+
 ```
 config
    author
