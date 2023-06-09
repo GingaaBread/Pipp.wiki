@@ -131,6 +131,10 @@ config
       date "10.06.1999"
 ```
 
+The title of the publication is the third part of the header. If it is too long to fit in one line, it will continue on the next line with no indentation. Pipp will not abbreviate the publication title. After the title follows double-spacing.
+
+The date of the publication is the fourth part of the header. It will be written out in the format: day (number) (without a leading 0), month (written), year (number). For example, 10.06.1999 would be written out as 10 June 1999. After the date follows double-spacing.
+
 ## Titles
 
 Titles are specified in the `title` configuration, only accepting the title without enclosed quotation marks or markdown. Pipp will automatically apply the correct MLA case for the title.
